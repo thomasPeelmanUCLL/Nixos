@@ -15,6 +15,7 @@
       #self.nixosModules.docker
       self.nixosModules.networking
       #self.nixosModules.aimodels
+      self.nixosModules.nordvpn
     ];
 
     boot.loader.systemd-boot.enable = true;

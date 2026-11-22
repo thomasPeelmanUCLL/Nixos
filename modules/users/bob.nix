@@ -29,7 +29,7 @@
     users.users.bob = {
       isNormalUser = true;
       description = "bob";
-      extraGroups = [ "networkmanager" "wheel" "video" "openrazer" "docker" ];
+      extraGroups = [ "networkmanager" "wheel" "video" "openrazer" "docker" "nordvpn" ];
       packages = with pkgs; [
         kdePackages.kate
         thunderbird
@@ -40,7 +40,7 @@
         digikam
         chatterino2
         gimp3
-        #anytype
+        anytype
         #brave
         element-desktop
         firefox
@@ -52,6 +52,7 @@
         ferdium
         #tmog
         forge-mtg
+        nordvpn
       ];
     };
   };
