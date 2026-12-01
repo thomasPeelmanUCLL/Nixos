@@ -2,7 +2,7 @@
 { inputs, ... }:
 
 {
-  flake.nixosModules.user-bob = { pkgs, ... }: 
+  flake.nixosModules.user-bob = { pkgs, pkgs-unstable, ... }: 
   /*
   let
     tmog = inputs.tmog.packages.${pkgs.system}.tmog;
@@ -30,6 +30,7 @@
       isNormalUser = true;
       description = "bob";
       extraGroups = [ "networkmanager" "wheel" "video" "openrazer" "docker" "nordvpn" ];
+
       packages = with pkgs; [
         kdePackages.kate
         thunderbird
@@ -41,19 +42,22 @@
         chatterino2
         gimp3
         anytype
-        #brave
+        brave
         element-desktop
         firefox
         jetbrains.datagrip
         rar
         unrar
         clamav
-        libreoffice-stable
         ferdium
         #tmog
         forge-mtg
-        nordvpn
-      ];
+      ] ++ (with pkgs-unstable; [
+        # Add unstable-only packages here, for example:
+        # ollama
+        # quickemu
+        libreoffice-stable
+      ]);
     };
   };
 }

@@ -2,7 +2,7 @@
 { ... }:
 
 {
-  flake.nixosModules.packages = { pkgs, ... }: {
+  flake.nixosModules.packages = { pkgs, pkgs-unstable, ... }: {
 
     programs.winbox = {
       enable = true;
@@ -41,7 +41,7 @@
       vlc
       mpv
 
-      nvtopPackages.full
+      
 
       remmina      # all-in-one GUI
       terminator   # split terminal
@@ -64,6 +64,10 @@
 
       php
 
-    ];
+    ]
+    ++ (with pkgs-unstable; [
+        # GPU monitoring from unstable
+        nvtop
+      ]);
   };
 }

@@ -1,5 +1,5 @@
 # Core system configuration for the "nixos" host.
-{ self, ... }:
+{ self, inputs, ... }:
 
 {
   flake.nixosModules.nixos-configuration = {
@@ -17,6 +17,14 @@
       #self.nixosModules.aimodels
       self.nixosModules.nordvpn
     ];
+
+    _module.args.pkgs-unstable = import inputs.nixpkgs-unstable {
+      system = "x86_64-linux";
+
+      config = {
+        allowUnfree = true;
+      };
+    };
 
     boot.loader.systemd-boot.enable = true;
 
@@ -38,6 +46,9 @@
 
     nixpkgs.config.allowUnfree = true;
 
+    #documentation.nixos.enable = false;
+
+
     nix.settings.experimental-features = [ "nix-command" "flakes" ];
     
     system.autoUpgrade = {
@@ -47,6 +58,7 @@
       allowReboot = false;  # set true if you want it to reboot automatically after upgrade
       flags = [
         "--update-input" "nixpkgs"
+        "--update-input" "nixpkgs-unstable"
         "--update-input" "nix-citizen"
         "--commit-lock-file"   # auto-commits flake.lock after update
       ];

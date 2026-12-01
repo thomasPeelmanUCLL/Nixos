@@ -2,7 +2,7 @@
 { inputs, ... }:
 
 {
-  flake.nixosModules.gaming = { pkgs, system, inputs, ... }: {
+  flake.nixosModules.gaming = { pkgs, pkgs-unstable, system, inputs, ... }: {
     programs.steam = {
       enable = true;
       remotePlay.openFirewall = true;
@@ -42,7 +42,12 @@
       prismlauncher
       lunar-client
       vesktop
-    ];
+    ]
+    ++ (with pkgs-unstable; [
+        # Add only packages you specifically want from unstable.
+        # Example:
+        # nvtopPackages.full
+      ]);
 
     programs.gamemode.enable = true;
 

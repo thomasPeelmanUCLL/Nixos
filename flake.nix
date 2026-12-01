@@ -2,7 +2,10 @@
   description = "Frederick's NixOS system";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+
 
   #all for nix-citizen and nix-gaming
     nix-citizen.url = "github:LovingMelody/nix-citizen";
@@ -24,5 +27,7 @@
     flake-parts.lib.mkFlake { inherit inputs; } {
       systems = [ "x86_64-linux" ];
       imports = [ (import-tree ./modules) ];
-    };
+
+    
+  };
 }
