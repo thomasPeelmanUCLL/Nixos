@@ -16,7 +16,7 @@
       self.nixosModules.obsstudio
       self.nixosModules.user-bob
       #self.nixosModules.database
-      #self.nixosModules.docker
+      self.nixosModules.docker
       self.nixosModules.networking
       #self.nixosModules.aimodels
       self.nixosModules.nordvpn
@@ -45,6 +45,7 @@
     # Use systemd-boot as the EFI bootloader.
     boot.loader.systemd-boot.enable = true;
 
+    boot.loader.systemd-boot.configurationLimit = 5;
     /*
     boot.loader.grub = {
       enable = true;

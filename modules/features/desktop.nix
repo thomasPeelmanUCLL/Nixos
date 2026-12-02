@@ -9,7 +9,7 @@
     services.desktopManager.plasma6.enable = true;
     #services.xserver.enable = true;
 
-    #virtualisation.virtualbox.host.enable = true;
+    virtualisation.virtualbox.host.enable = true;
     users.extraGroups.vboxusers.members = [ "bob" ];
 
 environment.sessionVariables = {
