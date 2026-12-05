@@ -47,7 +47,7 @@
 
     environment.systemPackages = with pkgs; [
       # Star Citizen / RSI Launcher from the nix-citizen flake.
-      inputs.nix-citizen.packages.${system}.rsi-launcher
+      #inputs.nix-citizen.packages.${system}.rsi-launcher
 
       rnnoise-plugin
       mangohud
@@ -64,8 +64,8 @@
         # Add only packages you specifically want from unstable.
         # Example:
         # nvtopPackages.full
+        inputs.nix-citizen.packages.${system}.rsi-launcher
       ]);
-
     # Enable GameMode, which can apply performance-oriented optimisations
     # while supported games are running.
     programs.gamemode.enable = true;
