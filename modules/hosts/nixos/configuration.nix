@@ -69,6 +69,7 @@
 
     # Allow unfree packages from the stable nixpkgs package set.
     nixpkgs.config.allowUnfree = true;
+    nixpkgs.config.cudaSupport = true;
 
     #documentation.nixos.enable = false;
 

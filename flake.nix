@@ -7,7 +7,7 @@
     # Stable NixOS base.
     # This provides the operating system, NixOS modules, and the default `pkgs`
     # package set used throughout the configuration.
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     # Separate unstable nixpkgs package set.
     # This is intentionally independent from the stable system base.

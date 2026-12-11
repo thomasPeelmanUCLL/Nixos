@@ -51,7 +51,7 @@
         digikam
         chatterino2
         gimp3
-        anytype
+        #anytype
         brave
         element-desktop
         firefox

@@ -31,10 +31,9 @@
 
     # Nix cache configuration for nix-citizen.
     # This allows binary substitution for Star Citizen-related packages.
-    nix.settings = {
+    nix.settings = {    
       substituters = [ "https://nix-citizen.cachix.org" ];
       trusted-public-keys = [
-        "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
         "nix-citizen.cachix.org-1:lPMkWc2X8XD4/7YPEEwXKKBg+SVbYTVrAaLA2wQTKCo="
       ];
     };
