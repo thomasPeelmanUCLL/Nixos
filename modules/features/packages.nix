@@ -19,6 +19,13 @@
     # Udev rules and support for Razer peripherals.
     services.udev.packages = [ pkgs.openrazer-daemon ];
     hardware.openrazer.enable = true;
+
+    programs.nh = {
+      enable = true;
+      flake = "/home/bob/Desktop/project/Nixos";   # sets NH_FLAKE for you
+      clean.enable = true;             # optional: automatic garbage collection
+      clean.extraArgs = "--keep-since 4d --keep 3";
+    };
     
     environment.systemPackages = with pkgs; [
       # CLI essentials
@@ -38,7 +45,7 @@
       nixfmt
 
       # rebuild using nh os switch /etc/nixos
-      nh
+      
 
       # Desktop utilities
       baobab
