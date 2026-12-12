@@ -8,8 +8,9 @@
 
     services.netbird.clients.default.login = {
       enable = true;
-      setupKeyFile = "/etc/netbird-setup-key";
+      setupKeyFile = "/home/bob/Desktop/keys/netbird-setup-key.txt";
+   
     };
-    
+
   };
 }
