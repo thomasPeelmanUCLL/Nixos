@@ -57,13 +57,14 @@
       prismlauncher
       lunar-client
       vesktop
+      #inputs.nix-citizen.packages.${system}.rsi-launcher
     ]
     ++ (with pkgs-unstable; [
         # Packages installed specifically from nixpkgs-unstable.
         # Add only packages you specifically want from unstable.
         # Example:
         # nvtopPackages.full
-        inputs.nix-citizen.packages.${system}.rsi-launcher
+        
       ]);
     # Enable GameMode, which can apply performance-oriented optimisations
     # while supported games are running.

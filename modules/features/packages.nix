@@ -58,7 +58,7 @@
 
       btop
 
-      #termius
+      termius
 
       easyeffects
 
@@ -71,6 +71,7 @@
 
       php
 
+      bottles
     ]
     ++ (with pkgs-unstable; [
         # Packages installed specifically from nixpkgs-unstable.

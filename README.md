@@ -97,7 +97,7 @@ nix flake update
 nix flake update nixpkgs
 
 # Clean up old generations, keep last 3
-nh clean all --keep 3
+nh clean all --keep 2
 
 # See all generations
 nix-env --list-generations --profile /nix/var/nix/profiles/system
