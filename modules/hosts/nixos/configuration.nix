@@ -20,6 +20,8 @@
       self.nixosModules.networking
       #self.nixosModules.aimodels
       self.nixosModules.nordvpn
+      self.nixosModules.netbird
+      self.nixosModules.nix-ld
     ];
 
     # Make the unstable nixpkgs package set available to every NixOS module
