@@ -80,11 +80,11 @@
         # Point at the FIRST shard; the second is found automatically if it
         # is in the same directory and readable by the service.
         model = "/srv/llms/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf";
-        alias = "qwen4";
-        jinja = true;
+        alias = "qwen4";            # model name used in API requests
+        jinja = true;               # use the chat template from the GGUF
         ctx-size = 32768;
         n-gpu-layers = 99;
-        n-cpu-moe = 30;
+        n-cpu-moe = 30;             # see tweak notes above; 40 is safer on 8 GiB
         flash-attn = "on";
         threads = 8;
       };
