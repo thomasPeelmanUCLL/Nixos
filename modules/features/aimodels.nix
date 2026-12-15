@@ -1,7 +1,7 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
-  flake.nixosModules.aimodels = { pkgs, ... }: {
+  flake.nixosModules.aimodels = { pkgs, pkgs-unstable, ... }: {
     services.ollama.enable = false;
 
     environment.systemPackages = [ pkgs.nodejs_22 ];
