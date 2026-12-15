@@ -15,9 +15,7 @@
         model = "/srv/llms/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf";
         alias = "qwen4";
         jinja = true;
-        ctx-size = 32768;
-        n-gpu-layers = 99;
-        n-cpu-moe = 30;
+        ctx-size = 16384;
         flash-attn = "on";
         threads = 8;
       };
