@@ -16,11 +16,11 @@
       self.nixosModules.obsstudio
       self.nixosModules.user-bob
       #self.nixosModules.database
-      self.nixosModules.docker
+      #self.nixosModules.docker
       self.nixosModules.networking
-      self.nixosModules.aimodels
+      #self.nixosModules.aimodels
       #self.nixosModules.nordvpn
-      self.nixosModules.netbird
+      #self.nixosModules.netbird
       self.nixosModules.nix-ld
     ];
 
